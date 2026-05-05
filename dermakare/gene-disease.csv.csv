@@ -1,0 +1,608 @@
+﻿GeneSymbol,DiseaseName,DirectEvidence
+A,Dermatitis,marker/mechanism
+ABCA6,"Dermatitis, Allergic Contact",marker/mechanism
+ACTL9,"Dermatitis, Atopic",marker/mechanism
+AHR,"Dermatitis, Atopic",marker/mechanism
+AHR,"Dermatitis, Contact",marker/mechanism
+AKR1B10,"Dermatitis, Contact",marker/mechanism
+AKR1C2,"Dermatitis, Contact",marker/mechanism
+ALDH2,"Dermatitis, Occupational",marker/mechanism
+ARTN,"Dermatitis, Atopic",marker/mechanism
+ASRGL1,"Dermatitis, Allergic Contact",marker/mechanism
+BCL2,"Dermatitis, Allergic Contact",marker/mechanism
+BCL2,"Dermatitis, Contact",marker/mechanism
+BDKRB2,"Dermatitis, Occupational",marker/mechanism
+BMP6,"Dermatitis, Allergic Contact",marker/mechanism
+C2,"Dermatitis, Irritant",marker/mechanism
+C2,Dermatomyositis,marker/mechanism
+C9,Dermatomyositis,marker/mechanism
+C9,Facial Dermatoses,marker/mechanism
+CALCRL,"Dermatitis, Allergic Contact",marker/mechanism
+CARD11,"Dermatitis, Atopic",marker/mechanism
+CASP8,"Dermatitis, Allergic Contact",marker/mechanism
+CASP8,"Dermatitis, Contact",marker/mechanism
+CBR1,"Dermatitis, Irritant",therapeutic
+CCDC80,"Dermatitis, Atopic",marker/mechanism
+CCL11,"Dermatitis, Atopic",marker/mechanism
+CCL17,"Dermatitis, Atopic",marker/mechanism
+CCL19,"Dermatitis, Allergic Contact",marker/mechanism
+CCL22,"Dermatitis, Atopic",marker/mechanism
+CCL24,"Dermatitis, Atopic",marker/mechanism
+CCL27,"Dermatitis, Contact",marker/mechanism
+CCL5,"Dermatitis, Atopic",marker/mechanism
+CCN2,"Dermatitis, Contact",marker/mechanism
+CCR1,"Dermatitis, Contact",marker/mechanism
+CCR2,"Dermatitis, Allergic Contact",marker/mechanism
+CCR3,"Dermatitis, Atopic",marker/mechanism
+CCR5,"Dermatitis, Atopic",marker/mechanism
+CD36,"Dermatitis, Allergic Contact",marker/mechanism
+CD3D,"Dermatitis, Allergic Contact",marker/mechanism
+CD44,"Dermatitis, Contact",marker/mechanism
+CD86,"Dermatitis, Contact",marker/mechanism
+CIDEC,"Dermatitis, Allergic Contact",marker/mechanism
+CISH,"Dermatitis, Allergic Contact",marker/mechanism
+CLDN1,"Dermatitis, Contact",marker/mechanism
+CNTN3,"Dermatitis, Allergic Contact",marker/mechanism
+CREM,"Dermatitis, Allergic Contact",marker/mechanism
+CRHR1,"Dermatitis, Contact",marker/mechanism
+CTSC,"Dermatitis, Allergic Contact",marker/mechanism
+CTSS,"Dermatitis, Contact",marker/mechanism
+CXCL10,"Dermatitis, Atopic",marker/mechanism
+CXCL12,Dermatitis,marker/mechanism
+CXCL14,"Dermatitis, Contact",marker/mechanism
+CXCL2,"Dermatitis, Allergic Contact",marker/mechanism
+CXCR3,"Dermatitis, Atopic",marker/mechanism
+CXCR3,"Dermatitis, Contact",marker/mechanism
+CYP1A1,"Dermatitis, Allergic Contact",marker/mechanism
+CYP1A1,"Dermatitis, Atopic",marker/mechanism
+CYP1A1,"Dermatitis, Contact",marker/mechanism
+CYP1B1,"Dermatitis, Contact",marker/mechanism
+DDIT3,"Dermatitis, Contact",marker/mechanism
+DEFB1,"Dermatitis, Contact",marker/mechanism
+DSG1,Dermatitis,marker/mechanism
+DUSP1,"Dermatitis, Contact",marker/mechanism
+EGF,Dermatitis,marker/mechanism
+EGFR,Dermatitis,marker/mechanism
+EMB,"Dermatitis, Allergic Contact",marker/mechanism
+EMSY,"Dermatitis, Atopic",marker/mechanism
+ETS2,"Dermatitis, Allergic Contact",marker/mechanism
+F13A1,"Dermatitis, Allergic Contact",marker/mechanism
+FABP4,"Dermatitis, Contact",marker/mechanism
+FCGR3B,"Dermatitis, Allergic Contact",marker/mechanism
+FGL2,"Dermatitis, Allergic Contact",marker/mechanism
+FLG,Dermatitis,marker/mechanism
+FLG,"Dermatitis, Atopic",marker/mechanism
+FLG,"Dermatitis, Atopic, 2",marker/mechanism
+FLG,"Dermatitis, Contact",marker/mechanism
+FOXP3,"Dermatitis, Occupational",marker/mechanism
+FTH1,"Dermatitis, Contact",marker/mechanism
+FYB1,"Dermatitis, Allergic Contact",marker/mechanism
+G6PD,"Dermatitis, Contact",marker/mechanism
+GCLC,"Dermatitis, Contact",marker/mechanism
+GLB1,"Dermatitis, Atopic",marker/mechanism
+GLB1,"Dermatitis, Contact",marker/mechanism
+GRK2,"Dermatitis, Allergic Contact",marker/mechanism
+GSR,"Dermatitis, Contact",marker/mechanism
+GSS,"Dermatitis, Contact",marker/mechanism
+GSTP1,"Dermatitis, Contact",marker/mechanism
+HDAC4,"Dermatitis, Contact",marker/mechanism
+HLA-B,Dermatitis,marker/mechanism
+HLA-B,Dermatomyositis,marker/mechanism
+HLA-DMA,"Dermatitis, Contact",marker/mechanism
+HLA-DMA,"Dermatitis, Occupational",marker/mechanism
+HLA-DPA1,"Dermatitis, Irritant",marker/mechanism
+HLA-DPB1,"Dermatitis, Irritant",marker/mechanism
+HLA-DQA1,Dermatitis,marker/mechanism
+HMOX1,"Dermatitis, Contact",marker/mechanism
+HSD11B1,"Dermatitis, Allergic Contact",marker/mechanism
+HSP90AA1,"Dermatitis, Contact",marker/mechanism
+HSPB1,"Dermatitis, Contact",marker/mechanism
+IER3,"Dermatitis, Irritant",marker/mechanism
+IFI30,"Dermatitis, Allergic Contact",marker/mechanism
+IFNG,"Dermatitis, Allergic Contact",marker/mechanism
+IFNG,"Dermatitis, Atopic",marker/mechanism
+IFNL3,"Dermatitis, Atopic",marker/mechanism
+IGFBP2,"Dermatitis, Contact",marker/mechanism
+IGFBP6,"Dermatitis, Contact",marker/mechanism
+IGSF6,"Dermatitis, Allergic Contact",marker/mechanism
+IL10,"Dermatitis, Allergic Contact",marker/mechanism
+IL10,"Dermatitis, Atopic",marker/mechanism
+IL10,"Dermatitis, Occupational",marker/mechanism
+IL13,Dermatitis,marker/mechanism
+IL13,"Dermatitis, Atopic",marker/mechanism
+IL18,"Dermatitis, Allergic Contact",marker/mechanism
+IL18,"Dermatitis, Contact",marker/mechanism
+IL1A,"Dermatitis, Allergic Contact",marker/mechanism
+IL1A,Dermatomyositis,marker/mechanism
+IL1B,"Dermatitis, Atopic",marker/mechanism
+IL1B,Dermatomyositis,marker/mechanism
+IL2,"Dermatitis, Allergic Contact",marker/mechanism
+IL23A,"Dermatitis, Atopic",marker/mechanism
+IL2RA,"Dermatitis, Allergic Contact",marker/mechanism
+IL31,"Dermatitis, Atopic",marker/mechanism
+IL32,"Dermatitis, Allergic Contact",marker/mechanism
+IL33,"Dermatitis, Atopic",marker/mechanism
+IL4,Dermatitis,marker/mechanism
+IL4,"Dermatitis, Allergic Contact",marker/mechanism
+IL4,"Dermatitis, Atopic",marker/mechanism
+IL5,"Dermatitis, Allergic Contact",marker/mechanism
+IL5,"Dermatitis, Atopic",marker/mechanism
+IL6,"Dermatitis, Atopic",marker/mechanism
+ING1,"Dermatitis, Contact",marker/mechanism
+IPCEF1,"Dermatitis, Allergic Contact",marker/mechanism
+ITGAM,"Dermatitis, Allergic Contact",marker/mechanism
+ITGB2,Dermatitis,marker/mechanism
+ITPR3,Acrodermatitis,marker/mechanism
+KIF2C,"Dermatitis, Contact",marker/mechanism
+KMO,"Dermatitis, Allergic Contact",marker/mechanism
+KNG1,"Dermatitis, Occupational",marker/mechanism
+KRT10,"Dermatitis, Contact",marker/mechanism
+KRT14,Dermatopathia pigmentosa reticularis,marker/mechanism
+KRT2,"Dermatitis, Contact",marker/mechanism
+KRT4,"Dermatitis, Contact",marker/mechanism
+LCN2,"Dermatitis, Contact",marker/mechanism
+MAPK8,"Dermatitis, Atopic",marker/mechanism
+MEOX1,"Dermatitis, Allergic Contact",marker/mechanism
+MLANA,"Dermatitis, Contact",marker/mechanism
+MMP10,"Dermatitis, Contact",marker/mechanism
+MMP8,"Dermatitis, Contact",marker/mechanism
+MRC1,"Dermatitis, Allergic Contact",marker/mechanism
+MSMO1,"MICROCEPHALY, CONGENITAL CATARACT, AND PSORIASIFORM DERMATITIS",marker/mechanism
+MXD1,"Dermatitis, Allergic Contact",marker/mechanism
+NAMPT,"Dermatitis, Allergic Contact",marker/mechanism
+NAT1,"Dermatitis, Occupational",marker/mechanism
+NAT2,"Dermatitis, Occupational",marker/mechanism
+NFE2L2,"Dermatitis, Allergic Contact",marker/mechanism
+NINJ1,"Dermatitis, Allergic Contact",marker/mechanism
+NOD2,Dermatitis,marker/mechanism
+NQO1,"Dermatitis, Contact",marker/mechanism
+NQO2,"Dermatitis, Contact",marker/mechanism
+NRG1,"Dermatitis, Contact",marker/mechanism
+NUMA1,"Dermatitis, Allergic Contact",marker/mechanism
+OR2B3,"Dermatitis, Irritant",marker/mechanism
+OSM,"Dermatitis, Contact",marker/mechanism
+OTULIN,"AUTOINFLAMMATION, PANNICULITIS, AND DERMATOSIS SYNDROME, AUTOSOMAL RECESSIVE",marker/mechanism
+OVOL1,"Dermatitis, Atopic",marker/mechanism
+PARP1,Dermatitis,marker/mechanism
+PHLDA1,"Dermatitis, Allergic Contact",marker/mechanism
+PI3,"Dermatitis, Contact",marker/mechanism
+PIM1,"Dermatitis, Allergic Contact",marker/mechanism
+PIR,"Dermatitis, Contact",marker/mechanism
+PLA2G4A,Dermatitis,marker/mechanism
+PLAT,"Dermatitis, Allergic Contact",marker/mechanism
+PPARA,"Dermatitis, Atopic",marker/mechanism
+PRDX4,"Dermatitis, Allergic Contact",marker/mechanism
+PRDX6,"Dermatitis, Contact",marker/mechanism
+PSMB9,Acrodermatitis,marker/mechanism
+PSMD12,"Dermatitis, Contact",marker/mechanism
+QPCT,"Dermatitis, Allergic Contact",marker/mechanism
+RAB32,"Dermatitis, Allergic Contact",marker/mechanism
+RGS1,"Dermatitis, Allergic Contact",marker/mechanism
+S100A8,"Dermatitis, Atopic",marker/mechanism
+S100A8,"Dermatitis, Contact",marker/mechanism
+SAA1,"Dermatitis, Contact",marker/mechanism
+SAT1,"Dermatitis, Allergic Contact",marker/mechanism
+SELE,"Dermatitis, Allergic Contact",marker/mechanism
+SELE,"Dermatitis, Atopic",marker/mechanism
+SERPINB3,"Dermatitis, Contact",marker/mechanism
+SERPINB4,"Dermatitis, Contact",marker/mechanism
+SHARPIN,Dermatitis,marker/mechanism
+SLC11A1,"Dermatitis, Atopic",marker/mechanism
+SLC2A3,"Dermatitis, Allergic Contact",marker/mechanism
+SLC39A4,Acrodermatitis,marker/mechanism
+SLC39A4,Acrodermatitis enteropathica,marker/mechanism
+SLC7A11,"Dermatitis, Contact",marker/mechanism
+SLC7A5,"Dermatitis, Allergic Contact",marker/mechanism
+SOCS1,"Dermatitis, Allergic Contact",marker/mechanism
+SOCS2,"Dermatitis, Allergic Contact",marker/mechanism
+SOD1,"Dermatitis, Contact",marker/mechanism
+SOD3,"Dermatitis, Contact",therapeutic
+SPP1,"Dermatitis, Allergic Contact",marker/mechanism
+ST6GAL1,"Dermatitis, Allergic Contact",marker/mechanism
+STAC,"Dermatitis, Allergic Contact",marker/mechanism
+STAT6,"Dermatitis, Atopic",therapeutic
+STOML2,"Dermatitis, Contact",marker/mechanism
+SYK,Dermatitis,marker/mechanism
+TLR4,"Dermatitis, Contact",marker/mechanism
+TLR7,"Dermatitis, Allergic Contact",marker/mechanism
+TLR8,"Dermatitis, Contact",marker/mechanism
+TMSB10,"Dermatitis, Allergic Contact",marker/mechanism
+TNF,"Dermatitis, Allergic Contact",marker/mechanism
+TNF,Dermatomyositis,marker/mechanism
+TNFAIP6,"Dermatitis, Allergic Contact",marker/mechanism
+TNFSF9,"Dermatitis, Contact",marker/mechanism
+TPSAB1,"Dermatitis, Contact",marker/mechanism
+TRIM10,"Dermatitis, Irritant",marker/mechanism
+TRIM31,"Dermatitis, Irritant",marker/mechanism
+TRIM40,"Dermatitis, Irritant",marker/mechanism
+TSLP,"Dermatitis, Atopic",marker/mechanism
+TXN,"Dermatitis, Contact",marker/mechanism
+TXNRD1,"Dermatitis, Contact",marker/mechanism
+UGT1A1,"Dermatitis, Contact",marker/mechanism
+UGT1A6,"Dermatitis, Contact",marker/mechanism
+UPP1,"Dermatitis, Allergic Contact",marker/mechanism
+VCAM1,Dermatitis,marker/mechanism
+VEGFA,"Dermatitis, Contact",marker/mechanism
+VNN1,"Dermatitis, Atopic",marker/mechanism
+VNN2,"Dermatitis, Atopic",marker/mechanism
+ZFP36,Dermatitis,marker/mechanism
+ZNF365,"Dermatitis, Atopic",marker/mechanism
+ZNF750,Seborrhea-Like Dermatitis with Psoriasiform Elements,marker/mechanism
+A,Dermatitis,marker/mechanism
+AP1S3,Psoriasis,marker/mechanism
+APOE,Psoriasis,marker/mechanism
+CARD14,Psoriasis,marker/mechanism
+CARM1,Psoriasis,marker/mechanism
+CAT,Psoriasis,marker/mechanism
+CP,Psoriasis,marker/mechanism
+CRP,Psoriasis,marker/mechanism
+CRY2,Psoriasis,therapeutic
+CSF2,Psoriasis,marker/mechanism
+CSMD1,Psoriasis,marker/mechanism
+CYP2S1,Psoriasis,marker/mechanism
+ERAP1,Psoriasis,marker/mechanism
+FBXL19,Psoriasis,marker/mechanism
+GJB2,Psoriasis,marker/mechanism
+HCAR2,Psoriasis,marker/mechanism
+HLA-A,Parapsoriasis,marker/mechanism
+HLA-C,Psoriasis,marker/mechanism
+HLA-E,Parapsoriasis,marker/mechanism
+IFIH1,Psoriasis,marker/mechanism
+IFNLR1,Psoriasis,marker/mechanism
+IL12B,Psoriasis,marker/mechanism
+IL13,Psoriasis,marker/mechanism
+IL1B,Psoriasis,marker/mechanism
+IL23A,Psoriasis,marker/mechanism
+IL23R,Psoriasis,marker/mechanism
+IL36RN,Psoriasis,marker/mechanism
+IL4,Psoriasis,marker/mechanism
+IL6,Psoriasis,marker/mechanism
+LCE3B,Psoriasis,marker/mechanism
+LCE3C,Psoriasis,marker/mechanism
+LCE3D,Psoriasis,marker/mechanism
+MKI67,Psoriasis,marker/mechanism
+NFKBIA,Psoriasis,marker/mechanism
+NOS2,Psoriasis,marker/mechanism
+PCNA,Psoriasis,marker/mechanism
+PPARG,Psoriasis,therapeutic
+PTTG1,Psoriasis,marker/mechanism
+REL,Psoriasis,marker/mechanism
+REN,Psoriasis,marker/mechanism
+RIGI,Psoriasis,marker/mechanism
+RNF114,Psoriasis,marker/mechanism
+RUNX3,Psoriasis,marker/mechanism
+S100A7,Psoriasis,marker/mechanism
+SERPINB8,Psoriasis,marker/mechanism
+SOD2,Psoriasis,marker/mechanism
+STAT3,Psoriasis,marker/mechanism
+TAGAP,Psoriasis,marker/mechanism
+TGFA,Psoriasis,marker/mechanism
+TNF,Psoriasis,marker/mechanism
+TNFAIP3,Psoriasis,marker/mechanism
+TNIP1,Psoriasis,marker/mechanism
+TP53,Psoriasis,marker/mechanism
+TRAF3IP2,Psoriasis,marker/mechanism
+TYK2,Psoriasis,marker/mechanism
+VEGFA,Psoriasis,marker/mechanism
+VNN1,Psoriasis,marker/mechanism
+VNN2,Psoriasis,marker/mechanism
+VNN3P,Psoriasis,marker/mechanism
+ZC3H12C,Psoriasis,marker/mechanism
+ZNF816,Psoriasis,marker/mechanism
+A,Dermatitis,marker/mechanism
+AHNAK,Chloracne,marker/mechanism
+ANKRD55,Chloracne,marker/mechanism
+BTG2,Chloracne,marker/mechanism
+CD28,Chloracne,marker/mechanism
+CDK6,Chloracne,marker/mechanism
+CDKN1B,Chloracne,marker/mechanism
+CREM,Chloracne,marker/mechanism
+CX3CR1,Chloracne,marker/mechanism
+CYCS,Chloracne,marker/mechanism
+EGFR,Chloracne,marker/mechanism
+EPPK1,Chloracne,marker/mechanism
+FRMD3,Chloracne,marker/mechanism
+GADD45A,Chloracne,marker/mechanism
+GSTM1,Chloracne,marker/mechanism
+GSTM3,Chloracne,marker/mechanism
+HBA1,Chloracne,marker/mechanism
+HBA2,Chloracne,marker/mechanism
+HBB,Chloracne,marker/mechanism
+HBD,Chloracne,marker/mechanism
+HBG1,Chloracne,marker/mechanism
+IL1B,"Pyogenic arthritis, pyoderma gangrenosum, and acne",marker/mechanism
+INTS13,Chloracne,marker/mechanism
+ITGB2,Chloracne,marker/mechanism
+KRT17,Chloracne,marker/mechanism
+MEFV,Acne Vulgaris,marker/mechanism
+NLRP3,Acne Vulgaris,marker/mechanism
+NOD2,Acne Vulgaris,marker/mechanism
+NT5C3A,Chloracne,marker/mechanism
+OSM,Chloracne,marker/mechanism
+PSTPIP1,Acne Vulgaris,marker/mechanism
+PSTPIP1,"Pyogenic arthritis, pyoderma gangrenosum, and acne",marker/mechanism
+PTGER4,Chloracne,marker/mechanism
+RAB11A,Chloracne,marker/mechanism
+RBP4,"RETINAL DYSTROPHY, IRIS COLOBOMA, AND COMEDOGENIC ACNE SYNDROME",marker/mechanism
+RPA1,Chloracne,marker/mechanism
+RSU1,Chloracne,marker/mechanism
+SERPINB9,Chloracne,marker/mechanism
+TGM1,Chloracne,marker/mechanism
+TOB1,Chloracne,marker/mechanism
+ZNF683,Chloracne,marker/mechanism
+A,Dermatitis,marker/mechanism
+ABCB5,Melanoma,marker/mechanism
+ACER3,Melanoma,marker/mechanism
+ADAMTS20,Melanoma,marker/mechanism
+AKR1B10,Melanoma,marker/mechanism
+ALDH1A1,Melanoma,marker/mechanism
+ALDH1A3,Melanoma,marker/mechanism
+APEX1,Melanoma,marker/mechanism
+ARL2,Melanoma,marker/mechanism
+ARL5B,Melanoma,marker/mechanism
+ARNT,Melanoma,marker/mechanism
+ASF1A,Melanoma,marker/mechanism
+ASIP,Melanoma,marker/mechanism
+ATM,Melanoma,marker/mechanism
+AURKA,Melanoma,marker/mechanism
+BAP1,Cutaneous Malignant Melanoma,marker/mechanism
+BAP1,Nevi and Melanomas,marker/mechanism
+BAP1,Uveal Melanoma,marker/mechanism
+BATF2,Melanoma,marker/mechanism
+BRAF,Cutaneous Malignant Melanoma,marker/mechanism
+BRAF,Melanoma,marker/mechanism
+BRAF,"Melanoma, Experimental",marker/mechanism
+BSG,Melanoma,marker/mechanism
+BZW1,Melanoma,marker/mechanism
+C11ORF68,Melanoma,marker/mechanism
+CALR,"Melanoma, Experimental",therapeutic
+CAPN1,Melanoma,marker/mechanism
+CASP10,Melanoma,marker/mechanism
+CASP8,Melanoma,marker/mechanism
+CBS,Melanoma,marker/mechanism
+CCDC63,Melanoma,marker/mechanism
+CD163L1,Melanoma,marker/mechanism
+CD274,Melanoma,marker/mechanism
+CDC50B,Melanoma,marker/mechanism
+CDK2,Melanoma,marker/mechanism
+CDK4,Cutaneous Malignant Melanoma,marker/mechanism
+CDKN1C,Melanoma,marker/mechanism
+CDKN2A,Cutaneous Malignant Melanoma,marker/mechanism
+CDKN2A,Melanoma,marker/mechanism
+CDKN2A,Melanoma astrocytoma syndrome,marker/mechanism
+CDKN2A,Melanoma-Pancreatic Cancer Syndrome,marker/mechanism
+CLNS1A,Melanoma,marker/mechanism
+CLU,Melanoma,therapeutic
+CNNM1,Melanoma,marker/mechanism
+CNR1,Cutaneous Malignant Melanoma,marker/mechanism
+COL2A1,Melanoma,marker/mechanism
+CP,Melanoma,marker/mechanism
+CPT1C,Melanoma,marker/mechanism
+CREB1,Cutaneous Malignant Melanoma,marker/mechanism
+CRYBG1,Melanoma,marker/mechanism
+CSF2,Melanoma,therapeutic
+CSF3,Melanoma,therapeutic
+CST6,Melanoma,marker/mechanism
+CTH,Melanoma,marker/mechanism
+CTLA4,Melanoma,therapeutic
+CUBN,Melanoma,marker/mechanism
+CUL3,Melanoma,marker/mechanism
+CYP1B1,Melanoma,marker/mechanism
+CYSLTR2,Uveal Melanoma,marker/mechanism
+DCBLD1,Melanoma,marker/mechanism
+DCC,Melanoma,marker/mechanism
+DDIT4L,Melanoma,marker/mechanism
+DLG2,Melanoma,marker/mechanism
+DNAJC1,Melanoma,marker/mechanism
+DNAJC15,Melanoma,marker/mechanism
+DRAP1,Melanoma,marker/mechanism
+DSC1,Melanoma,marker/mechanism
+E2F1,Melanoma,marker/mechanism|therapeutic
+ECHDC1,Melanoma,marker/mechanism
+EDA,Melanoma,marker/mechanism
+EIF1AD,Melanoma,marker/mechanism
+EIF1AX,Uveal Melanoma,marker/mechanism
+EP300,Melanoma,marker/mechanism
+EPB41,Melanoma,marker/mechanism
+EPHX3,Melanoma,marker/mechanism
+EPO,Melanoma,marker/mechanism
+EPOR,Melanoma,marker/mechanism
+ERBB4,Melanoma,marker/mechanism
+ERCC1,Melanoma,marker/mechanism
+F2RL1,Melanoma,marker/mechanism
+FASLG,Melanoma,therapeutic
+FASN,Melanoma,marker/mechanism
+FAT4,Melanoma,marker/mechanism
+FHIP2A,Melanoma,marker/mechanism
+FLT1,Melanoma,marker/mechanism
+FTO,Melanoma,marker/mechanism
+GAB2,Melanoma,marker/mechanism
+GDF15,Melanoma,marker/mechanism
+GLO1,Melanoma,marker/mechanism
+GNA11,Melanoma,marker/mechanism
+GNA11,Uveal Melanoma,marker/mechanism
+GNAQ,Melanoma,marker/mechanism
+GNAQ,Uveal Melanoma,marker/mechanism
+GOPC,Melanoma,marker/mechanism
+GPAM,Melanoma,marker/mechanism
+GPHA2,Melanoma,marker/mechanism
+GRIN2A,Melanoma,marker/mechanism
+GRM3,Melanoma,marker/mechanism
+HDAC2,Melanoma,marker/mechanism
+HDAC6,Melanoma,marker/mechanism
+HIKESHI,Melanoma,marker/mechanism
+HOXA9,Melanoma,marker/mechanism
+HOXB13,Melanoma,marker/mechanism
+HOXD12,Melanoma,marker/mechanism
+HPSE,Melanoma,marker/mechanism
+HRAS,Melanoma,marker/mechanism
+HS3ST5,Melanoma,marker/mechanism
+HSPA1A,Melanoma,marker/mechanism
+IFNA,Melanoma,therapeutic
+IFNA1,Melanoma,therapeutic
+IFNA2,Melanoma,therapeutic
+IFNA5,Melanoma,therapeutic
+IFNB1,Melanoma,therapeutic
+IFNB1,"Melanoma, Amelanotic",therapeutic
+IFNB1,"Melanoma, Experimental",therapeutic
+IFNG,Melanoma,therapeutic
+IL1RAPL1,Melanoma,marker/mechanism
+IL2,Melanoma,therapeutic
+INCENP,Melanoma,marker/mechanism
+IQCH,Melanoma,marker/mechanism
+JAKMIP2,Melanoma,marker/mechanism
+JMJD6,Cutaneous Malignant Melanoma,marker/mechanism
+JMJD6,Melanoma,marker/mechanism
+JMJD6,Uveal Melanoma,marker/mechanism
+KDM1A,Melanoma,marker/mechanism
+KDM1A,"Melanoma, Experimental",marker/mechanism
+KDM4A,Melanoma,marker/mechanism
+KDM4B,Melanoma,marker/mechanism
+KDM4C,Melanoma,marker/mechanism
+KDM4C,"Melanoma, Experimental",marker/mechanism
+KHDRBS2,Melanoma,marker/mechanism
+KIF18B,Melanoma,marker/mechanism
+KLRB1,Melanoma,marker/mechanism
+KLRK1,Melanoma,marker/mechanism
+LGALS3,Melanoma,marker/mechanism
+LRP1B,Melanoma,marker/mechanism
+LXN,Melanoma,marker/mechanism
+MAGEA1,Melanoma,marker/mechanism
+MAGEC1,Melanoma,marker/mechanism
+MAP2K1,Melanoma,marker/mechanism
+MAP2K2,Melanoma,marker/mechanism
+MAP3K5,Melanoma,marker/mechanism
+MAP3K9,Melanoma,marker/mechanism
+MBD4,Uveal Melanoma,marker/mechanism
+MC1R,Cutaneous Malignant Melanoma,marker/mechanism
+MC1R,Melanoma,marker/mechanism
+MDM2,Melanoma,marker/mechanism
+MELTF,Melanoma,marker/mechanism
+MET,Melanoma,marker/mechanism
+MIR340,Melanoma,marker/mechanism
+MITF,Cutaneous Malignant Melanoma,marker/mechanism
+MITF,Melanoma,marker/mechanism
+MLANA,Melanoma,marker/mechanism
+MLLT10,Melanoma,marker/mechanism
+MMP8,Melanoma,therapeutic
+MPST,Melanoma,marker/mechanism
+MRPL49,Melanoma,marker/mechanism
+MTAP,Melanoma,marker/mechanism
+MTPAP,Melanoma,marker/mechanism
+MX2,Melanoma,marker/mechanism
+MYO7A,Melanoma,marker/mechanism
+NDRG1,Melanoma,marker/mechanism
+NF1,Melanoma,marker/mechanism
+NFKBIE,Melanoma,marker/mechanism
+NGFR,Melanoma,marker/mechanism
+NPAP1,Melanoma,marker/mechanism
+NPPA,Melanoma,therapeutic
+NRAS,Melanoma,marker/mechanism
+NT5DC1,Melanoma,marker/mechanism
+NUS1,Melanoma,marker/mechanism
+PARP1,Melanoma,marker/mechanism
+PAX4,Melanoma,marker/mechanism
+PAX6,Melanoma,marker/mechanism
+PCDHB8,Melanoma,marker/mechanism
+PDCD1,Melanoma,therapeutic
+PHGDH,Melanoma,marker/mechanism
+PIP4K2A,Melanoma,marker/mechanism
+PKMYT1,Melanoma,marker/mechanism
+PLCB4,Melanoma,marker/mechanism
+PLCB4,Uveal Melanoma,marker/mechanism
+PMEL,Melanoma,marker/mechanism
+POMC,Melanoma,therapeutic
+POT1,Melanoma,marker/mechanism
+PPARD,Melanoma,therapeutic
+PPARG,Melanoma,marker/mechanism|therapeutic
+PPP1R14B,Melanoma,marker/mechanism
+PPP6C,Melanoma,marker/mechanism
+PRAME,Melanoma,marker/mechanism
+PRDX2,Melanoma,marker/mechanism
+PRSS23,Melanoma,marker/mechanism
+PTEN,Melanoma,marker/mechanism
+PTEN,"Melanoma, Experimental",marker/mechanism
+PTER,Melanoma,marker/mechanism
+PTGS2,Melanoma,marker/mechanism
+PTK2B,Melanoma,marker/mechanism
+PTPRK,Melanoma,marker/mechanism
+PTPRO,Melanoma,marker/mechanism
+PXN,"Melanoma, Experimental",marker/mechanism
+QPCT,Melanoma,marker/mechanism
+RAC1,Melanoma,marker/mechanism
+RAC2,Melanoma,marker/mechanism
+RAI1,Melanoma,marker/mechanism
+RAP1GAP,Melanoma,marker/mechanism
+RASA2,Melanoma,marker/mechanism
+RAX,Melanoma,marker/mechanism
+REC8,Melanoma,marker/mechanism
+RFX6,Melanoma,marker/mechanism
+RIN1,Melanoma,marker/mechanism
+ROS1,Melanoma,marker/mechanism
+RPP38,Melanoma,marker/mechanism
+RPS3,Melanoma,marker/mechanism
+S100A4,Melanoma,marker/mechanism
+SAC3D1,Melanoma,marker/mechanism
+SDHD,Melanoma,marker/mechanism
+SETDB1,Melanoma,marker/mechanism
+SF1,Melanoma,marker/mechanism
+SF3B1,Uveal Melanoma,marker/mechanism
+SIPA1,Melanoma,marker/mechanism
+SLC15A2,Melanoma,marker/mechanism
+SLC17A5,Melanoma,marker/mechanism
+SLC25A45,Melanoma,marker/mechanism
+SLC35G2,Melanoma,marker/mechanism
+SLC39A12,Melanoma,marker/mechanism
+SLC45A2,Melanoma,marker/mechanism
+SLC5A5,Melanoma,therapeutic
+SLC6A11,Melanoma,marker/mechanism
+STIP1,Melanoma,marker/mechanism
+STK11,Cutaneous Malignant Melanoma,marker/mechanism
+STX17,Melanoma,marker/mechanism
+SUZ12,Melanoma,marker/mechanism
+SYK,Melanoma,marker/mechanism
+SYT4,Melanoma,marker/mechanism
+TAS2R60,Melanoma,marker/mechanism
+TERT,Cutaneous Malignant Melanoma,marker/mechanism
+TERT,Melanoma,therapeutic
+TFPI2,Melanoma,marker/mechanism
+TLR4,Melanoma,marker/mechanism
+TMEM132B,Melanoma,marker/mechanism
+TNC,Melanoma,marker/mechanism
+TNF,Melanoma,therapeutic
+TNFRSF19,Melanoma,marker/mechanism
+TP53,Melanoma,marker/mechanism
+TRRAP,Melanoma,marker/mechanism
+TSPYL4,Melanoma,marker/mechanism
+TYR,Melanoma,marker/mechanism
+TYRP1,Melanoma,marker/mechanism
+UGT2B10,Melanoma,marker/mechanism
+USP6NL,Melanoma,marker/mechanism
+VEGFC,Melanoma,marker/mechanism
+VGLL2,Melanoma,marker/mechanism
+WDR74,Melanoma,marker/mechanism
+WFDC1,Melanoma,marker/mechanism
+XRCC3,Cutaneous Malignant Melanoma,marker/mechanism
+XRCC3,Melanoma,marker/mechanism
+ZNF438,Melanoma,marker/mechanism
+ZNF667-AS1,Uveal Melanoma,therapeutic
+ZNF831,Melanoma,marker/mechanism
+A,Dermatitis,marker/mechanism
+BACH2,Vitiligo,marker/mechanism
+CASP7,Vitiligo,marker/mechanism
+CCR6,Vitiligo,marker/mechanism
+CD44,Vitiligo,marker/mechanism
+CD80,Vitiligo,marker/mechanism
+CLNK,Vitiligo,marker/mechanism
+FOXP1,Vitiligo,marker/mechanism
+IFIH1,Vitiligo,marker/mechanism
+IKZF4,Vitiligo,marker/mechanism
+IL1A,Vitiligo,marker/mechanism
+MC1R,Vitiligo,marker/mechanism
+NFE2L2,Vitiligo,marker/mechanism
+NLRP1,VITILIGO-ASSOCIATED MULTIPLE AUTOIMMUNE DISEASE SUSCEPTIBILITY 1,marker/mechanism
+PIK3R1,Vitiligo,marker/mechanism
+SH2B3,Vitiligo,marker/mechanism
+SLA,Vitiligo,marker/mechanism
+TNF,Vitiligo,marker/mechanism
+TOB2,Vitiligo,marker/mechanism

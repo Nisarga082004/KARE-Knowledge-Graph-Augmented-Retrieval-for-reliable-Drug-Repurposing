@@ -1,0 +1,526 @@
+﻿ChemicalName,ChemicalID,DiseaseName,DiseaseID,DirectEvidence
+"12,20-dihydroxy-5,8,10,14-eicosatetraenoic acid",C040735,Psoriasis,MESH:D011565,marker/mechanism
+"1 alpha,24-dihydroxyvitamin D3",C023850,Psoriasis,MESH:D011565,therapeutic
+5-Methoxypsoralen,D000078223,Psoriasis,MESH:D011565,therapeutic
+Acitretin,D017255,Psoriasis,MESH:D011565,therapeutic
+Adapalene,D000068816,Psoriasis,MESH:D011565,therapeutic
+Adrenal Cortex Hormones,D000305,Psoriasis,MESH:D011565,therapeutic
+alclometasone dipropionate,C021137,Psoriasis,MESH:D011565,therapeutic
+amcinonide,C012716,Psoriasis,MESH:D011565,therapeutic
+Aminolevulinic Acid,D000622,Psoriasis,MESH:D011565,therapeutic
+Anthralin,D000875,Psoriasis,MESH:D011565,therapeutic
+azaribine,C100231,Psoriasis,MESH:D011565,therapeutic
+Azathioprine,D001379,Psoriasis,MESH:D011565,therapeutic
+azelaic acid,C010038,Psoriasis,MESH:D011565,therapeutic
+benoxaprofen,C011677,Psoriasis,MESH:D011565,therapeutic
+Betamethasone,D001623,Psoriasis,MESH:D011565,therapeutic
+"betamethasone-17,21-dipropionate",C011175,Psoriasis,MESH:D011565,therapeutic
+betamethasone benzoate,C015706,Psoriasis,MESH:D011565,therapeutic
+calcipotriene,C055085,Psoriasis,MESH:D011565,therapeutic
+Calcitriol,D002117,Psoriasis,MESH:D011565,therapeutic
+Chlorquinaldol,D002750,Psoriasis,MESH:D011565,therapeutic
+"Cholesterol, LDL",D008078,Psoriasis,MESH:D011565,marker/mechanism
+Clobetasol,D002990,Psoriasis,MESH:D011565,therapeutic
+clobetasone butyrate,C010893,Psoriasis,MESH:D011565,therapeutic
+Coal Tar,D003033,Psoriasis,MESH:D011565,therapeutic
+Colchicine,D003078,Psoriasis,MESH:D011565,therapeutic
+Cyclosporine,D016572,Psoriasis,MESH:D011565,therapeutic
+Dapsone,D003622,Psoriasis,MESH:D011565,therapeutic
+Dermatologic Agents,D003879,Psoriasis,MESH:D011565,therapeutic
+Desonide,D003898,Psoriasis,MESH:D011565,therapeutic
+Dimethyl Fumarate,D000069462,Psoriasis,MESH:D011565,marker/mechanism
+Etretinate,D005050,Psoriasis,MESH:D011565,therapeutic
+Fatty Acids,D005227,Psoriasis,MESH:D011565,marker/mechanism
+Ficusin,D005363,Psoriasis,MESH:D011565,therapeutic
+Fluocinonide,D005447,Psoriasis,MESH:D011565,therapeutic
+Folic Acid,D005492,Psoriasis,MESH:D011565,therapeutic
+Free Radicals,D005609,Psoriasis,MESH:D011565,marker/mechanism
+Fumarates,D005650,Psoriasis,MESH:D011565,therapeutic
+fumaric acid,C032005,Psoriasis,MESH:D011565,therapeutic
+hispidulin,C055957,Psoriasis,MESH:D011565,therapeutic
+Hydroxychloroquine,D006886,Psoriasis,MESH:D011565,marker/mechanism
+Hydroxyurea,D006918,Psoriasis,MESH:D011565,therapeutic
+Imiquimod,D000077271,Psoriasis,MESH:D011565,marker/mechanism
+indirubin,C027185,Psoriasis,MESH:D011565,therapeutic
+Isotretinoin,D015474,Psoriasis,MESH:D011565,therapeutic
+KL001,C574808,Psoriasis,MESH:D011565,therapeutic
+laurocapram,C035229,Psoriasis,MESH:D011565,therapeutic
+Leukotriene B4,D007975,Psoriasis,MESH:D011565,marker/mechanism
+Lithium,D008094,Psoriasis,MESH:D011565,marker/mechanism
+Lithium Carbonate,D016651,Psoriasis,MESH:D011565,marker/mechanism
+Mefloquine,D015767,Psoriasis,MESH:D011565,marker/mechanism
+Methotrexate,D008727,Psoriasis,MESH:D011565,therapeutic
+Methoxsalen,D008730,Psoriasis,MESH:D011565,therapeutic
+Minocycline,D008911,Psoriasis,MESH:D011565,therapeutic
+Mycophenolic Acid,D009173,Psoriasis,MESH:D011565,therapeutic
+naphthalan,C043836,Psoriasis,MESH:D011565,therapeutic
+oxymatrine,C037573,Psoriasis,MESH:D011565,therapeutic
+Phenylbutazone,D010653,Psoriasis,MESH:D011565,marker/mechanism
+pimecrolimus,C117268,Psoriasis,MESH:D011565,therapeutic
+Prednisolone,D011239,Psoriasis,MESH:D011565,therapeutic
+Qingdai compound,C530990,Psoriasis,MESH:D011565,therapeutic
+R 115866,C406527,Psoriasis,MESH:D011565,therapeutic
+Razoxane,D011929,Psoriasis,MESH:D011565,therapeutic
+ruxolitinib,C540383,Psoriasis,MESH:D011565,therapeutic
+Sirolimus,D020123,Psoriasis,MESH:D011565,therapeutic
+sotrastaurin,C543528,Psoriasis,MESH:D011565,therapeutic
+Steroids,D013256,Psoriasis,MESH:D011565,marker/mechanism
+Sulfasalazine,D012460,Psoriasis,MESH:D011565,therapeutic
+Tacrolimus,D016559,Psoriasis,MESH:D011565,therapeutic
+tamibarotene,C061133,Psoriasis,MESH:D011565,therapeutic
+tazarotene,C086827,Psoriasis,MESH:D011565,therapeutic
+Tetracycline,D013752,Psoriasis,MESH:D011565,therapeutic
+Thioguanine,D013866,Psoriasis,MESH:D011565,therapeutic
+Tobacco Smoke Pollution,D014028,Psoriasis,MESH:D011565,marker/mechanism
+tofacitinib,C479163,Psoriasis,MESH:D011565,therapeutic
+Tretinoin,D014212,Psoriasis,MESH:D011565,therapeutic
+Triglycerides,D014280,Psoriasis,MESH:D011565,marker/mechanism
+Trioxsalen,D014307,Psoriasis,MESH:D011565,therapeutic
+Troglitazone,D000077288,Psoriasis,MESH:D011565,therapeutic
+Uridine,D014529,Psoriasis,MESH:D011565,marker/mechanism
+Vitamin A,D014801,Psoriasis,MESH:D011565,therapeutic
+12-acetoxyhawtriwaic acid lactone,C513234,Dermatitis,MESH:D003872,therapeutic
+2-chloroethyl ethyl sulfide,C031278,Dermatitis,MESH:D003872,marker/mechanism
+"3,3-dimethylbutan-1-ol",C007469,Dermatitis,MESH:D003872,therapeutic
+3-xylene,C031285,Dermatitis,MESH:D003872,marker/mechanism
+"4-cyano-4-(2,3-dihydro-8-methoxy-1,4-benzodioxin-5-yl)cyclohexanecarboxylic acid",C539236,Dermatitis,MESH:D003872,therapeutic
+Air Pollutants,D000393,Dermatitis,MESH:D003872,marker/mechanism
+"Antigens, Dermatophagoides",D039741,Dermatitis,MESH:D003872,marker/mechanism
+Arsenic,D001151,Dermatitis,MESH:D003872,marker/mechanism
+Benzene,D001554,Dermatitis,MESH:D003872,marker/mechanism
+Betamethasone,D001623,Dermatitis,MESH:D003872,therapeutic
+centipedic acid,C531023,Dermatitis,MESH:D003872,therapeutic
+Chloroquine,D002738,Dermatitis,MESH:D003872,therapeutic
+Chlorpropamide,D002747,Dermatitis,MESH:D003872,marker/mechanism
+Cisplatin,D002945,Dermatitis,MESH:D003872,marker/mechanism
+Dapsone,D003622,Dermatitis,MESH:D003872,marker/mechanism
+deoxynivalenol,C007262,Dermatitis,MESH:D003872,marker/mechanism
+Dichlorvos,D004006,Dermatitis,MESH:D003872,marker/mechanism
+Dinitrofluorobenzene,D004139,Dermatitis,MESH:D003872,marker/mechanism
+Disulfiram,D004221,Dermatitis,MESH:D003872,marker/mechanism
+Docetaxel,D000077143,Dermatitis,MESH:D003872,marker/mechanism
+ETH 615,C069967,Dermatitis,MESH:D003872,therapeutic
+Ethinyl Estradiol-Norgestrel Combination,D019304,Dermatitis,MESH:D003872,marker/mechanism
+Fluorouracil,D005472,Dermatitis,MESH:D003872,marker/mechanism
+Free Radicals,D005609,Dermatitis,MESH:D003872,marker/mechanism
+Freund's Adjuvant,D005620,Dermatitis,MESH:D003872,marker/mechanism
+Gefitinib,D000077156,Dermatitis,MESH:D003872,marker/mechanism
+ginsenoside Rh1,C425564,Dermatitis,MESH:D003872,therapeutic
+Glutathione,D005978,Dermatitis,MESH:D003872,marker/mechanism
+Glyoxal,D006037,Dermatitis,MESH:D003872,marker/mechanism
+Gold,D006046,Dermatitis,MESH:D003872,marker/mechanism
+Hydroxychloroquine,D006886,Dermatitis,MESH:D003872,marker/mechanism
+Hydroxyurea,D006918,Dermatitis,MESH:D003872,marker/mechanism
+Imiquimod,D000077271,Dermatitis,MESH:D003872,marker/mechanism
+Indomethacin,D007213,Dermatitis,MESH:D003872,therapeutic
+Isotretinoin,D015474,Dermatitis,MESH:D003872,marker/mechanism|therapeutic
+JP8 aviation fuel,C098607,Dermatitis,MESH:D003872,marker/mechanism
+liposomal doxorubicin,C506643,Dermatitis,MESH:D003872,marker/mechanism
+Methotrexate,D008727,Dermatitis,MESH:D003872,marker/mechanism|therapeutic
+methylprednisolone aceponate,C078007,Dermatitis,MESH:D003872,therapeutic
+Minocycline,D008911,Dermatitis,MESH:D003872,marker/mechanism
+Mometasone Furoate,D000068656,Dermatitis,MESH:D003872,therapeutic
+Mustard Gas,D009151,Dermatitis,MESH:D003872,marker/mechanism
+neoarsphenamine,C073331,Dermatitis,MESH:D003872,marker/mechanism
+Nickel,D009532,Dermatitis,MESH:D003872,marker/mechanism
+Nicotine,D009538,Dermatitis,MESH:D003872,marker/mechanism
+Oxazolone,D010081,Dermatitis,MESH:D003872,marker/mechanism
+oxophenarsine,C100059,Dermatitis,MESH:D003872,marker/mechanism
+Particulate Matter,D052638,Dermatitis,MESH:D003872,marker/mechanism
+Penicillamine,D010396,Dermatitis,MESH:D003872,marker/mechanism
+Phorbol Esters,D010703,Dermatitis,MESH:D003872,marker/mechanism
+Picryl Chloride,D010853,Dermatitis,MESH:D003872,marker/mechanism
+pimecrolimus,C117268,Dermatitis,MESH:D003872,marker/mechanism
+Plant Extracts,D010936,Dermatitis,MESH:D003872,therapeutic
+Protein Kinase Inhibitors,D047428,Dermatitis,MESH:D003872,therapeutic
+Quinine,D011803,Dermatitis,MESH:D003872,marker/mechanism
+rhododendrol,C115945,Dermatitis,MESH:D003872,marker/mechanism
+Rolipram,D020889,Dermatitis,MESH:D003872,therapeutic
+Rotenone,D012402,Dermatitis,MESH:D003872,marker/mechanism
+Solvents,D012997,Dermatitis,MESH:D003872,marker/mechanism
+Sulfasalazine,D012460,Dermatitis,MESH:D003872,marker/mechanism
+Sunscreening Agents,D013473,Dermatitis,MESH:D003872,therapeutic
+Tacrolimus,D016559,Dermatitis,MESH:D003872,therapeutic
+Tetradecanoylphorbol Acetate,D013755,Dermatitis,MESH:D003872,marker/mechanism
+Ticlopidine,D013988,Dermatitis,MESH:D003872,marker/mechanism
+Tiopronin,D008625,Dermatitis,MESH:D003872,marker/mechanism
+tributyltin,C011559,Dermatitis,MESH:D003872,marker/mechanism
+trichloroacetaldehyde,C021100,Dermatitis,MESH:D003872,marker/mechanism
+Trichloroethylene,D014241,Dermatitis,MESH:D003872,marker/mechanism
+Valproic Acid,D014635,Dermatitis,MESH:D003872,marker/mechanism
+Vehicle Emissions,D001335,Dermatitis,MESH:D003872,marker/mechanism
+Vinorelbine,D000077235,Dermatitis,MESH:D003872,marker/mechanism
+Warfarin,D014859,Dermatitis,MESH:D003872,marker/mechanism
+Zinc,D015032,Dermatitis,MESH:D003872,marker/mechanism
+1-hydroxyalantolactone,C000599362,"Dermatitis, Atopic",MESH:D003876,therapeutic
+Adrenal Cortex Hormones,D000305,"Dermatitis, Atopic",MESH:D003876,marker/mechanism|therapeutic
+Air Pollutants,D000393,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+alclometasone dipropionate,C021137,"Dermatitis, Atopic",MESH:D003876,therapeutic
+"Antigens, Dermatophagoides",D039741,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+"Antigens, Fungal",D000946,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+astragalin,C001579,"Dermatitis, Atopic",MESH:D003876,therapeutic
+azelaic acid,C010038,"Dermatitis, Atopic",MESH:D003876,therapeutic
+Benzalkonium Compounds,D001548,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Betamethasone,D001623,"Dermatitis, Atopic",MESH:D003876,therapeutic
+Betamethasone Valerate,D001624,"Dermatitis, Atopic",MESH:D003876,therapeutic
+Biological Products,D001688,"Dermatitis, Atopic",MESH:D003876,marker/mechanism|therapeutic
+bisphenol A glucuronide,C512161,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+bronopol,C006827,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Butylated Hydroxyanisole,D002083,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Butylated Hydroxytoluene,D002084,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+calcipotriene,C055085,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Capsaicin,D002211,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Chlorhexidine,D002710,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+chloroacetamide,C013874,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+chlorocresol,C006984,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Chlorquinaldol,D002750,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Chromium,D002857,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+clobetasone butyrate,C010893,"Dermatitis, Atopic",MESH:D003876,therapeutic
+Coal Tar,D003033,"Dermatitis, Atopic",MESH:D003876,therapeutic
+cordycepin,C058120,"Dermatitis, Atopic",MESH:D003876,therapeutic
+CX 659S,C418807,"Dermatitis, Atopic",MESH:D003876,therapeutic
+Cyclic AMP,D000242,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Cyclophosphamide,D003520,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Dexamethasone,D003907,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+diazolidinylurea,C044982,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Dichlorophen,D004003,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Diethylhexyl Phthalate,D004051,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+diisononyl phthalate,C012125,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Dinitrochlorobenzene,D004137,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Dinitrofluorobenzene,D004139,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Dust,D004391,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+fexofenadine,C093230,"Dermatitis, Atopic",MESH:D003876,therapeutic
+Fluocinonide,D005447,"Dermatitis, Atopic",MESH:D003876,therapeutic
+Food Additives,D005503,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Formaldehyde,D005557,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Glucosamine,D005944,"Dermatitis, Atopic",MESH:D003876,therapeutic
+Glutaral,D005976,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+hydrocortisone-17-butyrate,C007975,"Dermatitis, Atopic",MESH:D003876,therapeutic
+imidazolidinyl urea,C006048,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Itraconazole,D017964,"Dermatitis, Atopic",MESH:D003876,therapeutic
+Kathon 886,C037057,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Ketoconazole,D007654,"Dermatitis, Atopic",MESH:D003876,therapeutic
+lauryl gallate,C008259,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Lead,D007854,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+matairesinol,C068935,"Dermatitis, Atopic",MESH:D003876,therapeutic
+Methoxychlor,D008731,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+mono(2-ethyl-5-hydroxyhexyl) phthalate,C479069,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+mono(2-ethyl-5-oxohexyl)phthalate,C080276,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+monobutyl phthalate,C028577,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+naphthalan,C043836,"Dermatitis, Atopic",MESH:D003876,therapeutic
+Nitrogen Dioxide,D009585,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+nivalenol,C038405,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+oleanolic acid 3-acetate,C052658,"Dermatitis, Atopic",MESH:D003876,therapeutic
+Ovalbumin,D010047,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Oxazolone,D010081,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Ozone,D010126,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Parathion,D010278,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Particulate Matter,D052638,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+phenoxyethanol,C005398,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Phenylmercuric Acetate,D010662,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Picryl Chloride,D010853,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+pimecrolimus,C117268,"Dermatitis, Atopic",MESH:D003876,therapeutic
+Piperonyl Butoxide,D010882,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+pirinixic acid,C006253,"Dermatitis, Atopic",MESH:D003876,therapeutic
+Plant Extracts,D010936,"Dermatitis, Atopic",MESH:D003876,therapeutic
+prednicarbate,C035287,"Dermatitis, Atopic",MESH:D003876,therapeutic
+Prednisolone,D011239,"Dermatitis, Atopic",MESH:D003876,therapeutic
+Propylene Glycols,D011409,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Propyl Gallate,D011435,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+quaternium-15,C018375,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Ribomunyl,C034206,"Dermatitis, Atopic",MESH:D003876,therapeutic
+Rosiglitazone,D000077154,"Dermatitis, Atopic",MESH:D003876,therapeutic
+Sorbic Acid,D013011,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+sphingosine phosphorylcholine,C005356,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Steroids,D013256,"Dermatitis, Atopic",MESH:D003876,therapeutic
+sulforaphane,C016766,"Dermatitis, Atopic",MESH:D003876,therapeutic
+Tacrolimus,D016559,"Dermatitis, Atopic",MESH:D003876,therapeutic
+Thalidomide,D013792,"Dermatitis, Atopic",MESH:D003876,therapeutic
+Thimerosal,D013849,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Thiocarbamates,D013859,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Tobacco Smoke Pollution,D014028,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+"Toluene 2,4-Diisocyanate",D014051,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Triclosan,D014260,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+triethanolamine,C009546,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+Vehicle Emissions,D001335,"Dermatitis, Atopic",MESH:D003876,marker/mechanism
+zafirlukast,C062735,"Dermatitis, Atopic",MESH:D003876,therapeutic
+"4-(4-(5,6,7,8-tetrahydro-5,5,8,8-tetramethyl-2-quinoxalinyl)-1,3-thiazol-2-yl)benzoic acid",C516309,Acne Vulgaris,MESH:D000152,therapeutic
+Adapalene,D000068816,Acne Vulgaris,MESH:D000152,therapeutic
+Alcohols,D000438,Acne Vulgaris,MESH:D000152,marker/mechanism
+amineptin,C011597,Acne Vulgaris,MESH:D000152,marker/mechanism
+Anti-Bacterial Agents,D000900,Acne Vulgaris,MESH:D000152,therapeutic
+azelaic acid,C010038,Acne Vulgaris,MESH:D000152,therapeutic
+Benzodiazepines,D001569,Acne Vulgaris,MESH:D000152,marker/mechanism
+Benzoyl Peroxide,D001585,Acne Vulgaris,MESH:D000152,therapeutic
+Betamethasone,D001623,Acne Vulgaris,MESH:D000152,therapeutic
+Clindamycin,D002981,Acne Vulgaris,MESH:D000152,therapeutic
+"Contraceptives, Oral",D003276,Acne Vulgaris,MESH:D000152,marker/mechanism|therapeutic
+Cyproterone Acetate,D017373,Acne Vulgaris,MESH:D000152,therapeutic
+Danazol,D003613,Acne Vulgaris,MESH:D000152,marker/mechanism
+Dapsone,D003622,Acne Vulgaris,MESH:D000152,therapeutic
+Dexamethasone,D003907,Acne Vulgaris,MESH:D000152,marker/mechanism
+dienogest,C023635,Acne Vulgaris,MESH:D000152,therapeutic
+Doxycycline,D004318,Acne Vulgaris,MESH:D000152,therapeutic
+drospirenone and ethinyl estradiol combination,C534342,Acne Vulgaris,MESH:D000152,therapeutic
+Erythromycin,D004917,Acne Vulgaris,MESH:D000152,therapeutic
+Estrogens,D004967,Acne Vulgaris,MESH:D000152,marker/mechanism
+Ethinyl Estradiol,D004997,Acne Vulgaris,MESH:D000152,marker/mechanism|therapeutic
+Ethinyl Estradiol-Norgestrel Combination,D019304,Acne Vulgaris,MESH:D000152,therapeutic
+etonogestrel,C044815,Acne Vulgaris,MESH:D000152,marker/mechanism
+Femovan,C055368,Acne Vulgaris,MESH:D000152,marker/mechanism
+Gefitinib,D000077156,Acne Vulgaris,MESH:D000152,marker/mechanism
+Isoniazid,D007538,Acne Vulgaris,MESH:D000152,marker/mechanism
+Isotretinoin,D015474,Acne Vulgaris,MESH:D000152,marker/mechanism|therapeutic
+Levonorgestrel,D016912,Acne Vulgaris,MESH:D000152,marker/mechanism
+Minocycline,D008911,Acne Vulgaris,MESH:D000152,therapeutic
+nomegestrol acetate,C038501,Acne Vulgaris,MESH:D000152,marker/mechanism
+Norethindrone,D009640,Acne Vulgaris,MESH:D000152,marker/mechanism
+norgestimate,C017576,Acne Vulgaris,MESH:D000152,therapeutic
+"norgestimate, ethinyl estradiol drug combination",C109079,Acne Vulgaris,MESH:D000152,therapeutic
+Oxytetracycline,D010118,Acne Vulgaris,MESH:D000152,therapeutic
+Prednisolone,D011239,Acne Vulgaris,MESH:D000152,therapeutic
+Progestins,D011372,Acne Vulgaris,MESH:D000152,marker/mechanism
+R 115866,C406527,Acne Vulgaris,MESH:D000152,therapeutic
+Retinoids,D012176,Acne Vulgaris,MESH:D000152,therapeutic
+Spironolactone,D013148,Acne Vulgaris,MESH:D000152,therapeutic
+Tetracycline,D013752,Acne Vulgaris,MESH:D000152,therapeutic
+Tetracyclines,D013754,Acne Vulgaris,MESH:D000152,therapeutic
+Tobacco Smoke Pollution,D014028,Acne Vulgaris,MESH:D000152,marker/mechanism
+Tretinoin,D014212,Acne Vulgaris,MESH:D000152,therapeutic
+Vitamin A,D014801,Acne Vulgaris,MESH:D000152,therapeutic
+Vitamin E,D014810,Acne Vulgaris,MESH:D000152,therapeutic
+zileuton,C063449,Acne Vulgaris,MESH:D000152,therapeutic
+1-(2-chloroethyl)-1-nitrosourea,C017139,Melanoma,MESH:D008545,therapeutic
+"2,4-dichlorophenol",C004762,Melanoma,MESH:D008545,marker/mechanism
+"2,5-dichlorophenol",C056892,Melanoma,MESH:D008545,marker/mechanism
+"2-methoxyestradiol-3,17-bis-O,O-sulfamate",C500344,Melanoma,MESH:D008545,therapeutic
+"3,4-dihydroxyphenylpropionic acid",C000995,Melanoma,MESH:D008545,therapeutic
+"3-(6-methoxypyridin-3-yl)-3-(2-oxo-3-(3-(5,6,7,8-tetrahydro(1,8)naphthyridin-2-yl)propyl)imidazolidin-1-yl)propionic acid",C478626,Melanoma,MESH:D008545,therapeutic
+3-aminobenzamide,C025160,Melanoma,MESH:D008545,therapeutic
+3-Iodobenzylguanidine,D019797,Melanoma,MESH:D008545,therapeutic
+3-phenylpropionic acid,C035253,Melanoma,MESH:D008545,therapeutic
+"4-((3-bromophenyl)amino)-6,7-dimethoxyquinazoline",C088860,Melanoma,MESH:D008545,therapeutic
+4-nerolidylcatechol,C110583,Melanoma,MESH:D008545,therapeutic
+"4-phenyl-5-(4-nitrocinnamoyl)-1,3,4-thiadiazolium-2-phenylamine",C116348,Melanoma,MESH:D008545,therapeutic
+"5,6-dihydro-5-azacytidine",C013938,Melanoma,MESH:D008545,therapeutic
+"6-hydroxy-2,5,7,8-tetramethylchroman-2-carboxylic acid",C010643,Melanoma,MESH:D008545,therapeutic
+8-bromocyclic GMP,C016276,Melanoma,MESH:D008545,therapeutic
+AC 93253,C542662,Melanoma,MESH:D008545,therapeutic
+Acetaminophen,D000082,Melanoma,MESH:D008545,therapeutic
+Acitretin,D017255,Melanoma,MESH:D008545,therapeutic
+Acridine Orange,D000165,Melanoma,MESH:D008545,therapeutic
+allyl isothiocyanate,C004471,Melanoma,MESH:D008545,therapeutic
+Antioxidants,D000975,Melanoma,MESH:D008545,therapeutic
+Apigenin,D047310,Melanoma,MESH:D008545,therapeutic
+aranoza,C447099,Melanoma,MESH:D008545,therapeutic
+Arsenic,D001151,Melanoma,MESH:D008545,marker/mechanism
+Artesunate,D000077332,Melanoma,MESH:D008545,therapeutic
+Astemizole,D016589,Melanoma,MESH:D008545,therapeutic
+AZD 6244,C517975,Melanoma,MESH:D008545,therapeutic
+Benomyl,D001542,Melanoma,MESH:D008545,marker/mechanism
+Benzothiazoles,D052160,Melanoma,MESH:D008545,therapeutic
+Betulinic Acid,D000094062,Melanoma,MESH:D008545,therapeutic
+"bis((2-oxindol-3-ylimino)-2-(2-aminoethyl)pyridine-N,N')copper(II)",C542674,Melanoma,MESH:D008545,therapeutic
+Bleomycin,D001761,Melanoma,MESH:D008545,therapeutic
+BOLD protocol,C059180,Melanoma,MESH:D008545,therapeutic
+Bosentan,D000077300,Melanoma,MESH:D008545,therapeutic
+Buthionine Sulfoximine,D019328,Melanoma,MESH:D008545,therapeutic
+caffeic acid,C040048,Melanoma,MESH:D008545,therapeutic
+caffeic acid phenethyl ester,C055494,Melanoma,MESH:D008545,therapeutic
+Caffeine,D002110,Melanoma,MESH:D008545,therapeutic
+Carbaryl,D012721,Melanoma,MESH:D008545,marker/mechanism
+Carboplatin,D016190,Melanoma,MESH:D008545,therapeutic
+Carmustine,D002330,Melanoma,MESH:D008545,marker/mechanism|therapeutic
+Cerulenin,D002569,Melanoma,MESH:D008545,therapeutic
+Chlorogenic Acid,D002726,Melanoma,MESH:D008545,therapeutic
+chlorozotocin,C007028,Melanoma,MESH:D008545,therapeutic
+cinnamaldehyde,C012843,Melanoma,MESH:D008545,therapeutic
+cinnamic acid,C029010,Melanoma,MESH:D008545,therapeutic
+Cisplatin,D002945,Melanoma,MESH:D008545,therapeutic
+Curcumin,D003474,Melanoma,MESH:D008545,therapeutic
+CVD protocol,C056619,Melanoma,MESH:D008545,therapeutic
+Cyclophosphamide,D003520,Melanoma,MESH:D008545,therapeutic
+Cysteinyldopa,D003548,Melanoma,MESH:D008545,marker/mechanism
+dabrafenib,C561627,Melanoma,MESH:D008545,therapeutic
+Dacarbazine,D003606,Melanoma,MESH:D008545,therapeutic
+Dactinomycin,D003609,Melanoma,MESH:D008545,therapeutic
+Decitabine,D000077209,Melanoma,MESH:D008545,therapeutic
+denileukin diftitox,C078456,Melanoma,MESH:D008545,therapeutic
+detorubicin,C017218,Melanoma,MESH:D008545,therapeutic
+Dicumarol,D001728,Melanoma,MESH:D008545,therapeutic
+Diethylstilbestrol,D004054,Melanoma,MESH:D008545,marker/mechanism
+Dinitrochlorobenzene,D004137,Melanoma,MESH:D008545,therapeutic
+Diphenhydramine,D004155,Melanoma,MESH:D008545,therapeutic
+Disulfiram,D004221,Melanoma,MESH:D008545,therapeutic
+Docetaxel,D000077143,Melanoma,MESH:D008545,therapeutic
+docosahexaenoyl-paclitaxel,C528070,Melanoma,MESH:D008545,therapeutic
+Doxorubicin,D004317,Melanoma,MESH:D008545,therapeutic
+dracorhodin,C060327,Melanoma,MESH:D008545,therapeutic
+elesclomol,C512195,Melanoma,MESH:D008545,therapeutic
+epigallocatechin gallate,C045651,Melanoma,MESH:D008545,therapeutic
+Epirubicin,D015251,Melanoma,MESH:D008545,therapeutic
+esorubicin,C030851,Melanoma,MESH:D008545,therapeutic
+ethyl-p-hydroxybenzoate,C012313,Melanoma,MESH:D008545,therapeutic
+Eugenol,D005054,Melanoma,MESH:D008545,therapeutic
+Famotidine,D015738,Melanoma,MESH:D008545,therapeutic
+farnesylthiosalicylic acid,C093323,Melanoma,MESH:D008545,therapeutic
+Fenretinide,D017313,Melanoma,MESH:D008545,therapeutic
+ferulic acid,C004999,Melanoma,MESH:D008545,therapeutic
+Folic Acid,D005492,Melanoma,MESH:D008545,therapeutic
+fosbretabulin,C058728,Melanoma,MESH:D008545,therapeutic
+fotemustine,C054368,Melanoma,MESH:D008545,therapeutic
+Gentian Violet,D005840,Melanoma,MESH:D008545,therapeutic
+Glucose,D005947,Melanoma,MESH:D008545,therapeutic
+hinokiflavone,C060299,Melanoma,MESH:D008545,therapeutic
+Histamine,D006632,Melanoma,MESH:D008545,therapeutic
+Hydrogen Peroxide,D006861,Melanoma,MESH:D008545,therapeutic
+hydroxycitric acid,C007999,Melanoma,MESH:D008545,therapeutic
+IN6CPBD,C523952,Melanoma,MESH:D008545,therapeutic
+Isotretinoin,D015474,Melanoma,MESH:D008545,therapeutic
+LAQ824,C477361,Melanoma,MESH:D008545,therapeutic
+Levamisole,D007978,Melanoma,MESH:D008545,therapeutic
+lometrexol,C045894,Melanoma,MESH:D008545,therapeutic
+Lomustine,D008130,Melanoma,MESH:D008545,therapeutic
+mancozeb,C013099,Melanoma,MESH:D008545,marker/mechanism
+Maneb,D008344,Melanoma,MESH:D008545,marker/mechanism
+Melphalan,D008558,Melanoma,MESH:D008545,therapeutic
+mirdametinib,C506614,Melanoma,MESH:D008545,therapeutic
+molgramostim,C082430,Melanoma,MESH:D008545,therapeutic
+N'-(2-chloroethyl)-N-(2-(methylsulfonyl)ethyl)-N'-nitrosourea,C051263,Melanoma,MESH:D008545,marker/mechanism
+N-(2-cyclohexyloxy-4-nitrophenyl)methanesulfonamide,C080955,Melanoma,MESH:D008545,therapeutic
+N-(2-(diethylamino)ethyl)-2-iodobenzamide,C475761,Melanoma,MESH:D008545,therapeutic
+Nelfinavir,D019888,Melanoma,MESH:D008545,therapeutic
+Niclosamide,D009534,Melanoma,MESH:D008545,therapeutic
+Nicotine,D009538,Melanoma,MESH:D008545,marker/mechanism
+Nitroprusside,D009599,Melanoma,MESH:D008545,therapeutic
+Novobiocin,D009675,Melanoma,MESH:D008545,therapeutic
+O(6)-benzyl-N-acetylguanosine,C090349,Melanoma,MESH:D008545,marker/mechanism
+oblimersen,C408162,Melanoma,MESH:D008545,therapeutic
+Octreotide,D015282,Melanoma,MESH:D008545,therapeutic
+Organometallic Compounds,D009942,Melanoma,MESH:D008545,therapeutic
+Orlistat,D000077403,Melanoma,MESH:D008545,therapeutic
+oryzalin,C012465,Melanoma,MESH:D008545,therapeutic
+oxybenzone,C005290,Melanoma,MESH:D008545,marker/mechanism
+Paclitaxel,D017239,Melanoma,MESH:D008545,therapeutic
+Pamidronate,D000077268,Melanoma,MESH:D008545,therapeutic
+Parathion,D010278,Melanoma,MESH:D008545,marker/mechanism
+p-coumaric acid,C495469,Melanoma,MESH:D008545,therapeutic
+peginterferon alfa-2b,C417083,Melanoma,MESH:D008545,therapeutic
+Penicillamine,D010396,Melanoma,MESH:D008545,therapeutic
+perfluorodecanoic acid,C036567,Melanoma,MESH:D008545,marker/mechanism
+perfluoro-n-nonanoic acid,C101816,Melanoma,MESH:D008545,marker/mechanism
+perfluoroundecanoic acid,C586085,Melanoma,MESH:D008545,marker/mechanism
+Pimozide,D010868,Melanoma,MESH:D008545,therapeutic
+Plant Extracts,D010936,Melanoma,MESH:D008545,therapeutic
+Platinum,D010984,Melanoma,MESH:D008545,therapeutic
+Platinum Compounds,D017671,Melanoma,MESH:D008545,therapeutic
+plitidepsin,C098980,Melanoma,MESH:D008545,therapeutic
+Polylactic Acid-Polyglycolic Acid Copolymer,D000077182,Melanoma,MESH:D008545,therapeutic
+PP regimen,C418366,Melanoma,MESH:D008545,therapeutic
+"pregna-4,17-diene-3,16-dione",C023617,Melanoma,MESH:D008545,therapeutic
+pyrimidin-2-one beta-ribofuranoside,C009131,Melanoma,MESH:D008545,therapeutic
+"pyrrole-2,3,5-tricarboxylic acid",C071226,Melanoma,MESH:D008545,marker/mechanism
+Reactive Oxygen Species,D017382,Melanoma,MESH:D008545,marker/mechanism
+Resveratrol,D000077185,Melanoma,MESH:D008545,therapeutic
+Ruthenium,D012428,Melanoma,MESH:D008545,therapeutic
+Ruthenium Compounds,D017975,Melanoma,MESH:D008545,therapeutic
+Rutin,D012431,Melanoma,MESH:D008545,therapeutic
+Semaxinib,C116890,Melanoma,MESH:D008545,therapeutic
+Sirolimus,D020123,Melanoma,MESH:D008545,therapeutic
+sodium arsenite,C017947,Melanoma,MESH:D008545,therapeutic
+Sodium Iodide,D012974,Melanoma,MESH:D008545,therapeutic
+Sorafenib,D000077157,Melanoma,MESH:D008545,therapeutic
+Sulindac,D013467,Melanoma,MESH:D008545,therapeutic
+Tamoxifen,D013629,Melanoma,MESH:D008545,therapeutic
+Temozolomide,D000077204,Melanoma,MESH:D008545,therapeutic
+temsirolimus,C401859,Melanoma,MESH:D008545,therapeutic
+Terfenadine,D016593,Melanoma,MESH:D008545,therapeutic
+Tetracaine,D013748,Melanoma,MESH:D008545,therapeutic
+Thalidomide,D013792,Melanoma,MESH:D008545,therapeutic
+Thioctic Acid,D008063,Melanoma,MESH:D008545,therapeutic
+Thiostrepton,D013883,Melanoma,MESH:D008545,therapeutic
+Titanocene Y,C518838,Melanoma,MESH:D008545,therapeutic
+Topotecan,D019772,Melanoma,MESH:D008545,therapeutic
+Toxaphene,D014112,Melanoma,MESH:D008545,marker/mechanism
+trametinib,C560077,Melanoma,MESH:D008545,therapeutic
+Tretinoin,D014212,Melanoma,MESH:D008545,therapeutic
+trichostatin A,C012589,Melanoma,MESH:D008545,therapeutic
+Triprolidine,D014311,Melanoma,MESH:D008545,therapeutic
+VDD protocol,C048526,Melanoma,MESH:D008545,therapeutic
+veliparib,C521013,Melanoma,MESH:D008545,therapeutic
+Vemurafenib,D000077484,Melanoma,MESH:D008545,therapeutic
+Vinblastine,D014747,Melanoma,MESH:D008545,therapeutic
+Vindesine,D014751,Melanoma,MESH:D008545,therapeutic
+Vinorelbine,D000077235,Melanoma,MESH:D008545,therapeutic
+Vitamin D,D014807,Melanoma,MESH:D008545,marker/mechanism
+Vitamin K 3,D024483,Melanoma,MESH:D008545,therapeutic
+zeniplatin,C060594,Melanoma,MESH:D008545,therapeutic
+Zinc,D015032,Melanoma,MESH:D008545,therapeutic
+butylphen,C006862,Vitiligo,MESH:D014820,marker/mechanism
+Clobetasol,D002990,Vitiligo,MESH:D014820,therapeutic
+hydroquinone,C031927,Vitiligo,MESH:D014820,marker/mechanism
+Methoxsalen,D008730,Vitiligo,MESH:D014820,therapeutic
+monobenzone,C006429,Vitiligo,MESH:D014820,therapeutic
+pimecrolimus,C117268,Vitiligo,MESH:D014820,therapeutic
+Reactive Oxygen Species,D017382,Vitiligo,MESH:D014820,marker/mechanism
+rhododendrol,C115945,Vitiligo,MESH:D014820,marker/mechanism
+Tacrolimus,D016559,Vitiligo,MESH:D014820,therapeutic
+Tolcapone,D000077867,Vitiligo,MESH:D014820,marker/mechanism
+Tretinoin,D014212,Vitiligo,MESH:D014820,therapeutic
+Trioxsalen,D014307,Vitiligo,MESH:D014820,therapeutic
+"1,2-dibromo-2,4-dicyanobutane",C039411,Eczema,MESH:D004485,marker/mechanism
+"2-(6-((3-(4-(diphenylmethoxy)piperidino)propyl)amino)imidazo(1,2-b)pyridazin-2-yl)-2-methylpropionic acid",C469683,Eczema,MESH:D004485,therapeutic
+Agent Orange,D000075182,Eczema,MESH:D004485,marker/mechanism
+Air Pollutants,D000393,Eczema,MESH:D004485,marker/mechanism
+alclometasone dipropionate,C021137,Eczema,MESH:D004485,therapeutic
+Alitretinoin,D000077556,Eczema,MESH:D004485,therapeutic
+amcinonide,C012716,Eczema,MESH:D004485,therapeutic
+Benomyl,D001542,Eczema,MESH:D004485,marker/mechanism
+"betamethasone-17,21-dipropionate",C011175,Eczema,MESH:D004485,therapeutic
+betamethasone benzoate,C015706,Eczema,MESH:D004485,therapeutic
+Carbamazepine,D002220,Eczema,MESH:D004485,marker/mechanism
+Carbaryl,D012721,Eczema,MESH:D004485,marker/mechanism
+Chloral Hydrate,D002697,Eczema,MESH:D004485,marker/mechanism
+Dexamethasone,D003907,Eczema,MESH:D004485,therapeutic
+diazolidinylurea,C044982,Eczema,MESH:D004485,marker/mechanism
+Diethylhexyl Phthalate,D004051,Eczema,MESH:D004485,marker/mechanism
+diisobutyl phthalate,C025605,Eczema,MESH:D004485,marker/mechanism
+diisodecyl phthalate,C042080,Eczema,MESH:D004485,marker/mechanism
+diisononyl phthalate,C012125,Eczema,MESH:D004485,marker/mechanism
+Dimethoate,D004117,Eczema,MESH:D004485,marker/mechanism
+Dinitrobenzenes,D004136,Eczema,MESH:D004485,marker/mechanism
+dinocap,C007500,Eczema,MESH:D004485,marker/mechanism
+Edaravone,D000077553,Eczema,MESH:D004485,marker/mechanism
+Fluorocarbons,D005466,Eczema,MESH:D004485,marker/mechanism
+Formaldehyde,D005557,Eczema,MESH:D004485,marker/mechanism
+Halcinonide,D006206,Eczema,MESH:D004485,therapeutic
+Hydrocortisone,D006854,Eczema,MESH:D004485,therapeutic
+Lead,D007854,Eczema,MESH:D004485,marker/mechanism
+mancozeb,C013099,Eczema,MESH:D004485,marker/mechanism
+Maneb,D008344,Eczema,MESH:D004485,marker/mechanism
+Methoxsalen,D008730,Eczema,MESH:D004485,therapeutic
+methyldithiocarbamate,C008435,Eczema,MESH:D004485,marker/mechanism
+mono-(2-ethylhexyl)phthalate,C016599,Eczema,MESH:D004485,marker/mechanism
+monoethyl phthalate,C581825,Eczema,MESH:D004485,marker/mechanism
+mono-isobutyl phthalate,C575690,Eczema,MESH:D004485,marker/mechanism
+nickel sulfate,C029938,Eczema,MESH:D004485,marker/mechanism
+Nitrogen Dioxide,D009585,Eczema,MESH:D004485,marker/mechanism
+Nitrogen Oxides,D009589,Eczema,MESH:D004485,marker/mechanism
+Particulate Matter,D052638,Eczema,MESH:D004485,marker/mechanism
+perfluorododecanoic acid,C522391,Eczema,MESH:D004485,marker/mechanism
+perfluorooctane sulfonic acid,C076994,Eczema,MESH:D004485,marker/mechanism
+perfluorooctanoic acid,C023036,Eczema,MESH:D004485,marker/mechanism
+perfluoroundecanoic acid,C586085,Eczema,MESH:D004485,marker/mechanism
+Phenylmercuric Acetate,D010662,Eczema,MESH:D004485,marker/mechanism
+Picryl Chloride,D010853,Eczema,MESH:D004485,marker/mechanism
+Polymyxin B,D011112,Eczema,MESH:D004485,marker/mechanism
+prednicarbate,C035287,Eczema,MESH:D004485,therapeutic
+propachlor,C011088,Eczema,MESH:D004485,marker/mechanism
+propineb,C012509,Eczema,MESH:D004485,marker/mechanism
+Tetrachlorodibenzodioxin,D013749,Eczema,MESH:D004485,marker/mechanism
+Thiram,D013893,Eczema,MESH:D004485,marker/mechanism
+Tretinoin,D014212,Eczema,MESH:D004485,marker/mechanism
+Trioxsalen,D014307,Eczema,MESH:D004485,therapeutic
+Vehicle Emissions,D001335,Eczema,MESH:D004485,marker/mechanism
+Vitamin K 1,D010837,Eczema,MESH:D004485,marker/mechanism
+Zineb,D015038,Eczema,MESH:D004485,marker/mechanism
